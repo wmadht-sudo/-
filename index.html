@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>امتحان تجريبي - كيريو</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+<header class="hero">
+  <div class="floating">
+    <span>💻</span><span>🚀</span><span>🤖</span>
+    <span>✨</span><span>🧠</span><span>⌨️</span>
+  </div>
+  <div class="brand">QURIO <span>✦</span></div>
+  <h1>امتحان تجريبي</h1>
+  <p>منصة كيريو — المستوى 1 إلى المستوى 17</p>
+  <div class="hero-bottom">🧩 اختبر مهاراتك البرمجية 🧩</div>
+</header>
+
+<main>
+
+<section id="start">
+
+<div class="stats">
+  <div class="stat purple"><b>30</b><span>إجمالي الأسئلة</span></div>
+  <div class="stat blue"><b>20</b><span>اختيار متعدد</span></div>
+  <div class="stat green"><b>10</b><span>صح وخطأ</span></div>
+</div>
+
+<div class="welcome">
+  <div class="robot">🤖</div>
+  <h2>جاهز للتحدي؟</h2>
+  <p>أدخل بياناتك وابدأ امتحان كيريو!</p>
+</div>
+
+<div class="notice" id="notice"></div>
+
+<div class="card">
+
+<label class="field">
+<span>👤 اسم الطالب</span>
+<input id="name" type="text" placeholder="اكتب اسمك">
+</label>
+
+<label class="field">
+<span>🏫 الفصل</span>
+<input id="group" type="text" placeholder="اكتب فصلك">
+</label>
+
+<button class="primary" id="startBtn">
+🚀 ابدأ الامتحان
+</button>
+
+</div>
+
+<div class="tip">
+  <span>💡</span>
+  <p>ركز جيدًا، اقرأ السؤال، ثم اختر الإجابة الصحيحة.</p>
+</div>
+
+</section>
+
+<section id="exam" class="hidden">
+
+<div class="top">
+  <div class="topline">
+    <b>💻 امتحان كيريو</b>
+    <span class="pill" id="attempt"></span>
+  </div>
+
+  <div class="ptext">
+    <span id="pt">0 من 30</span>
+    <span id="pp">0%</span>
+  </div>
+
+  <div class="bar"><div id="pb"></div></div>
+</div>
+
+<div class="result" id="result">
+  <div class="finish-emoji">🎉</div>
+  <h2>انتهى الامتحان!</h2>
+  <div class="score" id="score">0 / 30</div>
+  <div id="student"></div>
+
+  <div class="rgrid">
+    <div><b id="ms">0/20</b><span>اختيار</span></div>
+    <div><b id="ts">0/10</b><span>صح وغلط</span></div>
+    <div><b id="pct">0%</b><span>النسبة</span></div>
+  </div>
+
+  <button class="green" id="retry">🔄 إعادة حل الامتحان</button>
+  <button class="light" onclick="window.print()">🖨️ طباعة النتيجة</button>
+</div>
+
+<div class="sect">
+  <h2>🧠 اختر الإجابة الصحيحة</h2>
+  <span>20 سؤال</span>
+</div>
+
+<div id="mc"></div>
+
+<div class="sect">
+  <h2>⚡ صح أم خطأ</h2>
+  <span>10 أسئلة</span>
+</div>
+
+<div id="tf"></div>
+
+<div class="submit" id="submit">
+  <p id="hint">✍️ ابدأ الحل واستكمل الأسئلة.</p>
+  <button class="primary" id="submitBtn">🏁 تسليم الامتحان</button>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-icons">💻 ✨ 🤖 🚀</div>
+  <span>المشكلات التقنية والبرمجية</span>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
